@@ -406,7 +406,7 @@ if (showAdmin) {
             >
               Logout
             </button>
-          </div>
+          
         ) : (
           <button
             onClick={() => setShowAuthModal(true)}
@@ -439,6 +439,7 @@ if (showAdmin) {
 >
   Admin
 </button>
+</div>
 
       </header>
 
