@@ -1,14 +1,15 @@
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: system-ui, -apple-system, sans-serif;
 }
 
-body {
-  background-color: #f8fafc;
-  color: #0f172a;
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
 }
+
 
 .topbar {
   display: flex;
@@ -422,4 +423,63 @@ img:hover {
 .booking-form-card,
 .meta-box {
   box-shadow: 0 10px 24px rgba(15, 23, 42, 0.09);
+}
+
+/* Mobile Responsive Navbar */
+@media (max-width: 768px) {
+  /* Navbar ka main container (header / nav / .navbar) */
+  header,
+  nav,
+  .navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    gap: 10px;
+    width: 100%;
+  }
+
+  /* Logo left mein rahega */
+  .logo,
+  .navbar-brand {
+    order: 1;
+    font-size: 1.2rem;
+  }
+
+  /* Login aur Admin buttons top-right mein rahenge */
+  .nav-actions,
+  .auth-buttons {
+    order: 2;
+    display: flex;
+    gap: 6px;
+  }
+
+  .nav-actions button,
+  .auth-buttons button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  /* ALL EVENTS, UPCOMING, PAST tabs neeche full width mein aa jayenge */
+  .nav-links,
+  .nav-tabs {
+    order: 3;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  /* Search bar sabse neeche full width mein fit hoga */
+  .nav-search,
+  .search-input,
+  nav input[type="text"] {
+    order: 4;
+    width: 100%;
+    max-width: 100%;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
 }
